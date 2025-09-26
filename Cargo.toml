@@ -1,0 +1,17 @@
+[package]
+name = "form_crawler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.47", features = ["derive"] }
+env_logger = "0.11.8"
+fantoccini = { version = "0.22.0", default-features = false, features = ["rustls-tls"] }
+hex = "0.4.3"
+log = "0.4.28"
+reqwest = { version = "0.12.23", default-features = false, features = ["blocking", "rustls-tls"] }
+rustls = "0.23.32"
+scraper = "0.24.0"
+serde_json = "1.0.145"
+sha2 = "0.10.9"
+tokio = { version = "1.47.1", features = ["full"] }
